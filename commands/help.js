@@ -37,7 +37,7 @@ module.exports = {
             ).setDescription(`${Commands.join("\n")}
   
   Discord Music Bot Version: v${require("../package.json").version}
-  [✨ Support Server](https://discord.gg/qtAaZ3SG) | [GitHub](https://github.com/ALBINPRAVEEN) | By [ALBINPRAVEEN](https://albinpraveen.ml)`);
+  [✨ Support Server](https://discord.gg/qtAaZ3SG) | [GitHub](https://github.com/ALBINPRAVEEN) | By [ALBINPRAVEEN](https://albinpraveen.com)`);
     if (!args[0]) message.channel.send(Embed);
     else {
       let cmd =
@@ -116,7 +116,7 @@ SlashCommand: {
             ).setDescription(`${Commands.join("\n")}
   
   Discord Music Bot Version: v${require("../package.json").version}
-  [✨ Support Server](https://discord.gg/qtAaZ3SG) | [GitHub](https://github.com/ALBINPRAVEEN) | By [ALBINPRAVEEN](https://albinpraveen.ml)`);
+  [✨ Support Server](https://discord.gg/qtAaZ3SG) | [GitHub](https://github.com/ALBINPRAVEEN) | By [ALBINPRAVEEN](https://albinpraveen.com)`);
       if (!args) return interaction.send(Embed);
       else {
         let cmd =
